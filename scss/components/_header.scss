@@ -1,0 +1,73 @@
+.header {
+    padding: 55px 0;
+    background-color: $white-color;
+
+    &__wrap {
+        @include d-flex;
+        text-align: center;
+        gap: 20px;
+        justify-content: space-between;
+    }
+
+    &__britlex {
+        font-weight: 400;
+        font-size: 36px;
+        color: $main-color;
+
+        span {
+            color: #939393;
+        }
+    }
+
+    &__button-two {
+        display: none;
+
+        @include media (767) {
+            display: block
+        }
+    }
+
+    &__nav {
+        @include d-flex;
+        text-align: center;
+        align-items: center;
+        gap: 40px;
+
+        @include media (910) {
+            gap: 30px;
+        }
+
+        @include media(890) {
+            gap: 20px;
+        }
+
+        @include media (767) {
+            display: none;
+        }
+    }
+
+    &__nav-item {
+        font-weight: 500;
+        font-size: 20px;
+        color: $font-color;
+    }
+
+    &__button {
+        padding: 17px 57px;
+        border: 2px solid $font-color;
+        border-radius: 5px;
+        font-weight: 400;
+        font-size: 24px;
+        color: $main-color;
+        @include trn;
+
+        &:hover {
+            background-color: $font-color;
+            color: $white-color;
+        }
+
+         @include media (767) {
+            display: none;
+        }
+    }
+}

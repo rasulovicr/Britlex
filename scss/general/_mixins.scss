@@ -1,0 +1,18 @@
+@mixin d-flex($gap: 0) {
+    display: flex;
+    gap: #{$gap}px;
+}
+@mixin trn ($time: 0.3s) {
+    transition: all $time ease-in-out;
+}
+
+@mixin bckg ($background-color: rgb(124, 122, 122) ){
+    background-color: rgb(238, 236, 236);;
+    color: $main-color;
+}
+
+@mixin media($size) {
+    @media screen and (max-width: #{$size}px) {
+        @content;
+    }
+}

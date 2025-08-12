@@ -1,0 +1,210 @@
+.skills {
+    padding: 100px 0;
+
+    &__title {
+        font-weight: 600;
+        font-size: 48px;
+        line-height: 167%;
+        text-align: center;
+        color: $main-color;
+
+        @include media (1084) {
+            font-size: 36px;
+        }
+    }
+
+    &-card__img {
+        img {
+            width: 100%;
+        }
+    }
+
+    &-card {
+        width: 30%;
+        background: #f5f5f5;
+        border-radius: 10px;
+
+        @include media (767) {
+            width: 100%;
+        }
+    }
+
+    &__top-wrap {
+        display: flex;
+    }
+
+    &__top {
+        display: flex;
+    }
+
+    &__content {
+        padding: 0 20px;
+    }
+
+    &-card__title {
+        font-weight: 600;
+        font-size: 30px;
+        line-height: 267%;
+        color: $font-color;
+
+        @include media (1084) {
+            font-size: 22px;
+        }
+    }
+
+    &-card__subtitle {
+        font-weight: 400;
+        font-size: 16px;
+        color: $grey-color;
+        max-width: 347px;
+        margin-top: 15px;
+        margin-bottom: 32px;
+
+        @include media (1084) {
+            font-size: 14px;
+        }
+    }
+
+    &-card__button {
+        padding: 15px 50px;
+        margin-top: 33px;
+        margin-bottom: 44px;
+        background: $font-color;
+        border-radius: 5px;
+        font-weight: 500;
+        font-size: 18px;
+        color: $white-color;
+        border: 1px solid $main-color;
+
+        @include trn;
+
+        &:hover {
+            @include bckg;
+        }
+    }
+
+    &-card__button-three {
+        padding: 15px 50px;
+        margin-top: 50px;
+        margin-bottom: 44px;
+        background: $font-color;
+        border-radius: 5px;
+        font-weight: 500;
+        font-size: 18px;
+        color: $white-color;
+        border: 1px solid $main-color;
+
+        @include trn;
+
+        &:hover {
+            @include bckg;
+        }
+    }
+
+    &__cards {
+        margin-top: 90px;
+        display: flex;
+        gap: 18px;
+
+        @include media (767) {
+            align-items: center;
+            flex-direction: column;
+            text-align: center;
+        }
+    }
+
+    &-cards__two {
+        width: calc(33.3% - 9px);
+        background: #f5f5f5;
+        border-radius: 10px;
+        height: 570px;
+
+        @include media (767) {
+            width: 100%;
+        }
+    }
+
+    &__content-two {
+        padding: 0 40px;
+    }
+
+    &-card__title-two {
+        font-weight: 600;
+        font-size: 30px;
+        line-height: 267%;
+        color: $font-color;
+
+        @include media (1084) {
+            font-size: 22px;
+        }
+    }
+
+    &-card__subtitle-two {
+        font-weight: 400;
+        font-size: 16px;
+        color: $grey-color;
+
+        @include media (1084) {
+            font-size: 14px;
+        }
+    }
+
+    &-card__title-three {
+        font-weight: 600;
+        font-size: 30px;
+        line-height: 267%;
+        color: $font-color;
+
+        @include media (1084) {
+            font-size: 22px;
+        }
+    }
+
+    &-card__subtitle-three {
+        font-weight: 400;
+        font-size: 16px;
+        color: $grey-color;
+        margin-top: 20px;
+
+        @include media (1084) {
+            font-size: 14px;
+        }
+    }
+
+    &-card__content {
+        padding: 20px 30px;
+        max-width: 330px;
+    }
+
+    &-cards-four {
+        display: flex;
+        justify-content: space-between;
+        background: #f5f5f5;
+        border-radius: 10px;
+
+     @include media (767) {
+        flex-direction: column;
+        align-items: center;
+    }
+    }
+
+    &-card__title-four {
+        font-weight: 600;
+        font-size: 30px;
+        line-height: 267%;
+        color: $font-color;
+    }
+
+    &-card__subtitle-four {
+        font-weight: 400;
+        font-size: 16px;
+        color: $grey-color;
+        margin-bottom: 25px;
+    }
+    
+    @include media (1084) {
+        img {
+            width: 100%;
+        }
+    } 
+} 

@@ -1,0 +1,104 @@
+.banner {
+
+    &__content-img {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+
+        @include media (767) {
+            img {
+                display: none;
+            }
+        }
+    }
+
+    &__wrap {
+        @include d-flex;
+        justify-content: space-between;
+        align-items: center;
+
+        @include media (767) {
+            flex-direction: column;
+        }
+    }
+
+    &__content {
+        max-width: 534px;
+
+        @include media (767) {
+            display: flex;
+            flex-direction: column;
+            text-align: center;
+            align-items: center;
+        }
+    }
+
+    &__title {
+        font-weight: 600;
+        font-size: 64px;
+        line-height: 125%;
+        color: $main-color;
+
+        @include media (992) {
+            font-size: 48px;
+        }
+
+        @include media (767) {
+            font-size: 36px;
+        }
+
+        @include media (320) {
+            font-size: 24px;
+        }
+    }
+
+    &__subtitle {
+        font-weight: 400;
+        font-size: 24px;
+        color: $grey-color;
+        margin-top: 40px;
+        margin-bottom: 60px;
+
+        @include media (992) {
+            font-size: 20px;
+        }
+
+        @include media (767) {
+            font-size: 16px;
+        }
+
+        @include media (320) {
+            font-size: 14px;
+        }
+    }
+
+    &__button {
+        padding: 32px 105px;
+        border-radius: 15px;
+        background: $font-color;
+        font-weight: 400;
+        font-size: 36px;
+        color: $white-color;
+        border: 1px solid $main-color;
+        @include trn;
+        
+        &:hover {
+           @include bckg;
+        }
+
+        @include media (992) {
+            font-size: 24px;
+            padding: 25px 70px;
+        }
+
+        @include media (767) {
+            font-size: 18px;
+        }
+    }
+
+    &__img {
+        img {
+            width: 100%;
+        }
+    }
+}
